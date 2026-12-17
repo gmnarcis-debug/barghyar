@@ -1,0 +1,6 @@
+{
+  "name": "برق‌یار",
+  "description": "آموزش گام‌به‌گام و شبیه‌ساز تخصصی سیم‌کشی برق ساختمان و صنعتی (کاملاً آفلاین) — تیم نرم‌افزاری ردلاین سافت البرز",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

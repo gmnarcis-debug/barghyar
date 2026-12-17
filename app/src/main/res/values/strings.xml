@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">برق‌یار</string>
+    <string name="app_subtitle">آموزش و شبیه‌ساز تخصصی برق ساختمان و صنعتی</string>
+    <string name="offline_badge">۱۰۰٪ آفلاین و بدون نیاز به اینترنت</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_tutorials">آموزش‌ها</string>
+    <string name="nav_simulator">شبیه‌ساز</string>
+    <string name="nav_tools">ابزارها</string>
+    <string name="nav_about">درباره</string>
+    <string name="dev_team_name">تیم نرم‌افزاری ردلاین سافت البرز</string>
+    <string name="manager_name">مهندس مهدی رضایی</string>
+    <string name="support_email">gmnarcis@gmail.com</string>
+</resources>
